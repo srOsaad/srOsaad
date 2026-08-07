@@ -1,16 +1,19 @@
-## Hi there 👋
+# Shahryar Rahman Saad
 
-<!--
-**srOsaad/srOsaad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer based in Melbourne. Self-taught since primary school,
+working across desktop, mobile and system-level software.
 
-Here are some ideas to get you started:
+Junior Software Engineer at Technohaven Company Ltd.
+Studying a Bachelor of Computer Science at Swinburne University of Technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Working with:** C++ · Qt · Flutter/Dart · Kotlin · Python
+**Currently learning:** Rust · TypeScript
+
+### Selected work
+- **Team Device Monitoring System** — C++/Qt fleet management with live
+  screen streaming and UDP device discovery
+- **Metro Card Balance & Analytics** — Flutter/NFC reader that decodes
+  raw transit card transaction data
+- **Music Player** — Flutter + Media3, published to Google Play
+
+srsaad.com · linkedin.com/in/sr-saad
